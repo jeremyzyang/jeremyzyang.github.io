@@ -31,6 +31,9 @@ Jeremy Yang, Noah Yonack, Kate Zyskowski, Denis Yarats, Johnny Ho, Jerry Ma <br/
 
 In collaboration with the team.
 
+<ins> **[Collaboration beats routing](https://www.perplexity.ai/hub/blog/collaboration-beats-routing)** </ins> <br/>
+
+
 <ins> **[Self-improving skills](https://www.perplexity.ai/hub/blog/self-improving-skills)** </ins> <br/>
 
 
