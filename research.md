@@ -31,6 +31,9 @@ Jeremy Yang, Noah Yonack, Kate Zyskowski, Denis Yarats, Johnny Ho, Jerry Ma <br/
 
 In collaboration with the team.
 
+<ins> **[Perplexity Guardian 1 Decider for cybersecurity](https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity)** </ins> <br/>
+
+
 <ins> **[Collaboration beats routing](https://www.perplexity.ai/hub/blog/collaboration-beats-routing)** </ins> <br/>
 
 
